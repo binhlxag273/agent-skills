@@ -21,7 +21,7 @@ Claude Code, hoặc ứng dụng desktop có Claude Code:
 
 ```bash
 claude plugin marketplace add binhlxag273/agent-skills
-claude plugin install infra-design@agent-skills
+claude plugin install infra-design@binhlxag273-skills
 ```
 
 Repo muốn đề nghị cài sẵn thì khai trong `.claude/settings.json`:
@@ -29,9 +29,9 @@ Repo muốn đề nghị cài sẵn thì khai trong `.claude/settings.json`:
 ```json
 {
   "extraKnownMarketplaces": {
-    "agent-skills": { "source": { "source": "github", "repo": "binhlxag273/agent-skills" } }
+    "binhlxag273-skills": { "source": { "source": "github", "repo": "binhlxag273/agent-skills" } }
   },
-  "enabledPlugins": { "infra-design@agent-skills": true }
+  "enabledPlugins": { "infra-design@binhlxag273-skills": true }
 }
 ```
 

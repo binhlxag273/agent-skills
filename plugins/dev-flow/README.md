@@ -15,7 +15,7 @@ Mọi skill chỉ đọc và báo cáo: không sửa code, không bình luận l
 
 ```bash
 claude plugin marketplace add binhlxag273/agent-skills
-claude plugin install dev-flow@agent-skills
+claude plugin install dev-flow@binhlxag273-skills
 ```
 
 ## Giấy phép

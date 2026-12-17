@@ -1,0 +1,25 @@
+# dev-flow
+
+Skill cho vòng phát triển phần mềm, chạy bằng Claude Code. Trước đây nằm trong `.claude/skills/` của triagent.
+
+| Skill | Dùng khi | Gọi |
+|---|---|---|
+| `grilling` | Ý tưởng hay kế hoạch còn mơ hồ: hỏi theo vòng tới khi hai bên hiểu như nhau | tự nhận, hoặc `/grill-me` |
+| `grill-me` | Lối tắt gọi `grilling` | `/dev-flow:grill-me` |
+| `role-review` | Có nên làm không, thiết kế có đúng không, tin được tới đâu: chấm PR hay issue theo vai product, architect, reliability rồi tới code | tự nhận, hoặc `/dev-flow:role-review #12` |
+| `code-review` | Chỉ cần tìm lỗi trong diff: mỗi lỗi có `file:dòng`, cách làm nó xảy ra và mức bằng chứng | tự nhận, hoặc `/dev-flow:code-review #12` |
+
+Mọi skill chỉ đọc và báo cáo: không sửa code, không bình luận lên GitHub, không merge nếu không được nhờ đúng việc đó.
+
+## Cài
+
+```bash
+claude plugin marketplace add binhlxag273/agent-skills
+claude plugin install dev-flow@agent-skills
+```
+
+## Giấy phép
+
+MIT. `grilling` và `grill-me` lấy từ [mattpocock/skills](https://github.com/mattpocock/skills) (MIT, giữ nguyên
+`LICENSE` trong thư mục của chúng). `role-review` và `code-review` tự viết. `role-review` lấy ý từ mattpocock/skills,
+garrytan/gstack, addyosmani/agent-skills (đều MIT) và Google eng-practices, không chép nguyên văn.

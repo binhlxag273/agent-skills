@@ -6,6 +6,7 @@ không chứa địa chỉ máy, tên dịch vụ thật hay bí mật (CI kiể
 | Plugin | Làm gì |
 |---|---|
 | [`infra-design`](plugins/infra-design) | AI desktop thiết kế hạ tầng của triagent qua `orchestrator mcp`: đọc, kiểm, đề xuất; không triển khai |
+| [`dev-flow`](plugins/dev-flow) | Vòng phát triển theo vai: phỏng vấn yêu cầu (`grilling`), review theo vai (`role-review`), tìm lỗi trong code (`code-review`) |
 
 ```bash
 claude plugin marketplace add binhlxag273/agent-skills

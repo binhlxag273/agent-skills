@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "triagent": {
+      "command": "${TRIAGENT_ORCHESTRATOR:-orchestrator}",
+      "args": ["mcp", "--url", "${TRIAGENT_OPERATOR_URL:-http://127.0.0.1:50061}"],
+      "env": { "ORCH_OPERATOR_TOKEN": "${ORCH_OPERATOR_TOKEN}" }
+    }
+  }
+}

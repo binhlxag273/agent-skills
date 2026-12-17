@@ -1,0 +1,49 @@
+# Ví dụ bản mô tả: web công khai chạy ở hai nhà cung cấp, một database, một service ở máy biên.
+name = "example"
+
+[[clusters]]
+provider = "hetzner"
+region = "fsn1"
+
+[[clusters]]
+provider = "self"
+region = "hcm"
+
+[machines.small-app]
+cpu = 2
+ram_gb = 4
+
+[machines.db-medium]
+cpu = 2
+ram_gb = 8
+region = "fsn1"
+role = "db"
+
+[machines.edge-box]
+cpu = 4
+ram_gb = 8
+role = "edge"
+
+[services.web]
+image = "ghcr.io/acme/web:1.4.2"
+port = 3000
+machine = "small-app"
+replicas = 2
+max_replicas = 4
+public = "app.example.com"
+spread = 2
+health_path = "/health"
+slo = { availability = 99.5, p95_ms = 300 }
+env = { NODE_ENV = "production", DATABASE_URL = "secret://db-example-url" }
+uses = ["db"]
+
+[services.kiosk]
+image = "ghcr.io/acme/kiosk:0.3.0"
+port = 8080
+machine = "edge-box"
+target = "edge"
+
+[databases.db]
+size_gb = 20
+machine = "db-medium"
+password = "secret://db-example-password"

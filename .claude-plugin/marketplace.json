@@ -1,0 +1,16 @@
+{
+  "name": "agent-skills",
+  "owner": {
+    "name": "binhlxag273"
+  },
+  "metadata": {
+    "description": "Skill và plugin dùng chung cho các repo của binhlxag273, định dạng marketplace Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "infra-design",
+      "source": "./plugins/infra-design",
+      "description": "Thiết kế bản mô tả hạ tầng (service, database, cụm, máy theo hạng), kiểm và gửi đề xuất chờ người duyệt qua `orchestrator mcp`. Không triển khai."
+    }
+  ]
+}

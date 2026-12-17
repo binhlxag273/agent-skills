@@ -1,0 +1,16 @@
+{
+  "name": "infra-design",
+  "version": "0.1.0",
+  "description": "Thiết kế bản mô tả hạ tầng của triagent, kiểm và gửi đề xuất chờ người duyệt qua `orchestrator mcp`. Không triển khai.",
+  "author": {
+    "name": "binhlxag273"
+  },
+  "repository": "https://github.com/binhlxag273/agent-skills",
+  "keywords": [
+    "infrastructure",
+    "k3s",
+    "mcp",
+    "triagent"
+  ],
+  "license": "MIT"
+}

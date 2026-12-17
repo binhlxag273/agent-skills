@@ -11,6 +11,11 @@
       "name": "infra-design",
       "source": "./plugins/infra-design",
       "description": "Thiết kế bản mô tả hạ tầng (service, database, cụm, máy theo hạng), kiểm và gửi đề xuất chờ người duyệt qua `orchestrator mcp`. Không triển khai."
+    },
+    {
+      "name": "dev-flow",
+      "source": "./plugins/dev-flow",
+      "description": "Vòng phát triển theo vai: phỏng vấn yêu cầu, review theo vai product, architect, reliability, và tìm lỗi trong code. Chỉ đọc và báo cáo."
     }
   ]
 }

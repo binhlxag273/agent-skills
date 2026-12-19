@@ -5,7 +5,7 @@ không chứa địa chỉ máy, tên dịch vụ thật hay bí mật (CI kiể
 
 | Plugin | Làm gì |
 |---|---|
-| [`infra-design`](plugins/infra-design) | AI desktop thiết kế hạ tầng của triagent qua `orchestrator mcp`: đọc, kiểm, đề xuất; không triển khai |
+| [`infra-design`](plugins/infra-design) | AI desktop thiết kế hạ tầng và thiết kế tính năng của triagent qua `orchestrator mcp`: đọc, kiểm, đề xuất; không triển khai |
 | [`dev-flow`](plugins/dev-flow) | Vòng phát triển theo vai: phỏng vấn yêu cầu (`grilling`), review theo vai (`role-review`), tìm lỗi trong code (`code-review`) |
 | [`pstack`](https://github.com/michael-denyer/pstack-claude) | Bên ngoài, MIT. `poteto-mode` và các playbook, nguyên tắc viết code, review nhiều agent. Marketplace chỉ trỏ tới repo gốc nên luôn lấy bản mới nhất |
 

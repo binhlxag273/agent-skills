@@ -10,7 +10,7 @@
     {
       "name": "infra-design",
       "source": "./plugins/infra-design",
-      "description": "Thiết kế bản mô tả hạ tầng (service, database, cụm, máy theo hạng), kiểm và gửi đề xuất chờ người duyệt qua `orchestrator mcp`. Không triển khai."
+      "description": "Thiết kế bản mô tả hạ tầng (service, database, cụm, máy theo hạng) và bản thiết kế tính năng, kiểm rồi gửi qua `orchestrator mcp`: đề xuất hạ tầng chờ người duyệt, thiết kế vào repo thiết kế. Không triển khai."
     },
     {
       "name": "dev-flow",

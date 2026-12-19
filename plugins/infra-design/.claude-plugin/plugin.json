@@ -1,7 +1,7 @@
 {
   "name": "infra-design",
-  "version": "0.1.0",
-  "description": "Thiết kế bản mô tả hạ tầng của triagent, kiểm và gửi đề xuất chờ người duyệt qua `orchestrator mcp`. Không triển khai.",
+  "version": "0.2.0",
+  "description": "Thiết kế hạ tầng và thiết kế tính năng của triagent: kiểm rồi gửi đề xuất hạ tầng chờ người duyệt, và gửi bản thiết kế tính năng vào repo thiết kế, qua `orchestrator mcp`. Không triển khai.",
   "author": {
     "name": "binhlxag273"
   },
@@ -10,7 +10,8 @@
     "infrastructure",
     "k3s",
     "mcp",
-    "triagent"
+    "triagent",
+    "design"
   ],
   "license": "MIT"
 }

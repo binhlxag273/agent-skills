@@ -1,6 +1,6 @@
 {
   "name": "infra-design",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Thiết kế hạ tầng và thiết kế tính năng của triagent: kiểm rồi gửi đề xuất hạ tầng chờ người duyệt, và gửi bản thiết kế tính năng vào repo thiết kế, qua `orchestrator mcp`. Không triển khai.",
   "author": {
     "name": "binhlxag273"

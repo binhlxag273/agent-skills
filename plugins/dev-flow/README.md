@@ -11,6 +11,11 @@ Skill cho vòng phát triển phần mềm, chạy bằng Claude Code. Trước 
 
 Mọi skill chỉ đọc và báo cáo: không sửa code, không bình luận lên GitHub, không merge nếu không được nhờ đúng việc đó.
 
+Repo khai luồng tài liệu thiết kế (`CONVENTIONS.md` có mục `## Tài liệu thiết kế`, hoặc `AGENTS.md` chỉ một skill thiết
+kế) thì grill xong `grilling` chuyển sang skill thiết kế đó thay vì mở issue tay, và hai skill review đối chiếu diff với
+tài liệu (dòng `Design:` của PR hay link trong issue): phạm vi, quyết định đã chốt, điều kiện xong. Repo không khai thì
+giữ như cũ.
+
 ## Cài
 
 ```bash

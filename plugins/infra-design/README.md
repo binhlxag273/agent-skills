@@ -5,7 +5,8 @@ Plugin giúp AI desktop thiết kế hạ tầng và thiết kế tính năng c�
 - skill `infra-design` dạy viết bản mô tả hạ tầng cấp cao: service, database, công khai, trần số bản, SLO, máy theo
   hạng, đích k3s hoặc edge, spread
 - skill `feature-design` dẫn người dùng tới một bản thiết kế tính năng đủ trường, kiểm rồi gửi vào repo thiết kế của dự
-  án; orchestrator thẩm định và lo việc mở issue
+  án; orchestrator thẩm định và lo việc mở issue. Không có MCP (phiên cloud, claude.ai trên web) thì skill soạn bản nháp
+  và mở PR nháp (nhánh `draft/`) trên repo thiết kế; orchestrator dò PR nháp và đi tiếp như đường MCP
 - cấu hình MCP trỏ tới lệnh cục bộ `orchestrator mcp`, để đọc hiện trạng, kiểm và gửi đề xuất
 
 AI chỉ đề xuất. Không có công cụ triển khai hay mở issue: đề xuất hạ tầng vào hàng chờ duyệt của orchestrator, người

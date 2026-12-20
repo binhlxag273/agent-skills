@@ -28,3 +28,16 @@ Each round the user answers reshapes the tree: settled decisions push the fronti
 Finding _facts_ is your job, never the user's. When a frontier question needs a fact from the environment (filesystem, tools, etc.), dispatch a sub-agent with a fresh context window to find it; don't ask the user for anything you could look up yourself. The _decisions_ are the user's: put each to them and wait.
 
 The session is done when the frontier is empty: every branch of the design tree visited, every fact looked up, nothing left silently assumed. Do not act on it until the user confirms you have reached a shared understanding.
+
+## Sau khi chốt: tài liệu thiết kế trước, issue sau
+
+Người dùng xác nhận đã hiểu nhau rồi nhờ mở issue thì xem repo có khai luồng tài liệu thiết kế không: `CONVENTIONS.md`
+có mục `## Tài liệu thiết kế`, hoặc `AGENTS.md` (`CLAUDE.md`) chỉ một skill thiết kế cho bước mở issue.
+
+- **Có khai:** đừng mở issue tay. Gọi skill thiết kế mà `AGENTS.md` chỉ, đưa kèm mọi quyết định đã chốt trong buổi grill
+  (mục tiêu, phạm vi trong và ngoài, quyết định kèm lý do, điều kiện xong, rủi ro). Skill đó chỉ hỏi phần còn thiếu, rồi
+  lo việc đưa tài liệu vào repo thiết kế; issue sinh từ tài liệu và có link tới nó. `AGENTS.md` không chỉ skill nào thì
+  hỏi người dùng một câu trước khi làm.
+- **Không khai:** mở issue như thường, ghi các quyết định đã chốt vào thân issue.
+
+Mỗi tính năng một tài liệu, một luồng riêng; buổi grill chạm nhiều repo thì mỗi repo đi trọn luồng của nó.

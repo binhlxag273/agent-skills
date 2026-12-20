@@ -5,6 +5,10 @@ Hai câu tách riêng. Làm đúng y một thiết kế sai vẫn là sai.
 ## A. Có đúng thiết kế đã chốt?
 
 - So từng điều đã chốt trong issue với diff: thiếu gì, làm thừa gì, làm khác gì. Trích dòng của issue cho mỗi điểm.
+- Có tài liệu thiết kế thì đối chiếu với nó trước issue: `### Trong` có làm đủ không, có đụng `### Ngoài` không, diff có
+  trái dòng nào ở `## Quyết định đã chốt` không, và mỗi ô của `## Điều kiện xong` có test hay lệnh kiểm. Làm khác tài
+  liệu mà PR không nói vì sao là `reject`; ô điều kiện xong chưa có cách kiểm là `concern` phải sửa. Trích câu tài liệu
+  cho mỗi điểm.
 - So với luật bắt buộc trong `AGENTS.md` (hoặc `CLAUDE.md`) và các dòng liên quan của tài liệu quyết định kiến trúc.
   Trái luật là `reject`. Trái một quyết định mà không nói gì về nó cũng là `reject`.
 - Nằm đúng chỗ chưa: đúng thành phần, đúng tầng, dùng lại thứ đã có.

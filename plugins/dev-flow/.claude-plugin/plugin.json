@@ -1,7 +1,7 @@
 {
   "name": "dev-flow",
-  "version": "0.2.0",
-  "description": "Vòng phát triển theo vai: phỏng vấn yêu cầu (grilling, grill-me), review theo vai product, architect, reliability (role-review) và tìm lỗi trong code (code-review).",
+  "version": "0.3.0",
+  "description": "Vòng phát triển theo vai: phỏng vấn yêu cầu (grilling, grill-me), review theo vai product, architect, reliability (role-review), tìm lỗi trong code (code-review) và chuyển trạng thái issue khi bắt đầu làm (issue-status).",
   "author": {
     "name": "binhlxag273"
   },

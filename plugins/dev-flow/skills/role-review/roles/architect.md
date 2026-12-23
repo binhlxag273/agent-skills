@@ -2,6 +2,8 @@
 
 Hai câu tách riêng. Làm đúng y một thiết kế sai vẫn là sai.
 
+Khi diff thêm tích hợp, kiểm bằng chứng so sánh mã có sẵn, Marketplace, MCP hoặc SDK với phần tự viết. Nêu cụ thể phần trùng và phương án dùng lại nếu có. Thiếu bằng chứng là điểm cần làm rõ, không mặc định plugin đáp ứng quyền hay chạy nền.
+
 ## A. Có đúng thiết kế đã chốt?
 
 - So từng điều đã chốt trong issue với diff: thiếu gì, làm thừa gì, làm khác gì. Trích dòng của issue cho mỗi điểm.

@@ -9,6 +9,10 @@ argument-hint: "<#issue> [in-progress | in-review | blocked | release]"
 Người khác (người, agent khác) nhìn issue để biết có ai đang làm chưa. Nên khi bắt đầu làm một issue, việc **đầu tiên**
 là chuyển nó sang In Progress, trước khi sửa code. Chưa chuyển được thì chưa làm.
 
+## Sau khi nhận, trước khi triển khai
+
+Trước khi thêm tích hợp hoặc viết lại chức năng, kiểm tra mã và cấu hình hiện có, rồi Marketplace, plugin/MCP chính thức và SDK được duy trì. Ưu tiên dùng lại → adapter mỏng → mở rộng → tự viết. Đối chiếu quyền tối thiểu, dữ liệu ra ngoài, chạy nền khi không có phiên chat, tương thích và chi phí vận hành. Không tự cài, cấp quyền hay tắt sandbox để thử. Không tra được thì ghi “chưa kiểm chứng”, không kết luận “không có”. Trong PR nêu ứng viên, nguồn, phép thử và lý do chọn hoặc loại. Ví dụ: plugin gửi tin chưa chắc nhận được callback khi tắt phiên chat; chỉ thay phần đã kiểm chứng, giữ kiểm quyền ở lõi.
+
 ## 1. Kiểm trước khi nhận
 
 Đọc issue và mọi bình luận của nó (`gh api repos/<owner>/<repo>/issues/<n>` và `.../issues/<n>/comments`).

@@ -40,6 +40,10 @@ MCP thì kiểm cấu hình theo README của plugin (lệnh `orchestrator` trê
 | `supersedes` | | mã thay đổi mà bản này thay thế |
 | `note` | | phiên bản này đổi gì so với bản trước |
 
+## Bàn giao không phụ thuộc máy cá nhân
+
+Đọc [hướng dẫn bàn giao](handoff.md) khi thiết kế liên repo, tích hợp, di trú, nghiên cứu, định giá hoặc bổ sung tài liệu vì coder bị vướng. Áp dụng cả khi sửa thiết kế hiện hữu. Mặc định theo quy trình bên dưới; nếu người dùng chỉ định rõ luồng khác, giữ đúng phạm vi đã được phép, không tự suy rộng quyền xuất bản.
+
 ## Quy trình
 
 1. **Phỏng vấn theo vòng.** Dựng cây quyết định của tính năng. Mỗi vòng hỏi mọi câu đã đủ điều kiện để hỏi, đánh số, kèm

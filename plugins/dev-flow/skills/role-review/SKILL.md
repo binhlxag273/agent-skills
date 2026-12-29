@@ -4,6 +4,10 @@ description: Review một PR, nhánh hoặc issue lần lượt theo vai product
 argument-hint: "<#PR | nhánh | #issue>"
 ---
 
+## Khi review issue hoặc thiết kế
+
+Đóng vai coder không có lịch sử chat và không truy cập được máy người thiết kế. Mở link từ issue, kiểm phiên bản, phụ thuộc, contract và fixture đủ viết test; chỉ rõ thiếu gì bằng một ca không thể triển khai. Đối chiếu mã thực thi với tài liệu, dữ liệu khởi tạo và test. Phân biệt thiếu để viết code, thiếu để đóng issue và thiếu để vận hành thật. Không biến quyết định giá hay credential thật thành rào cản cho mock.
+
 # Review theo vai
 
 Câu hỏi là "có cần X không" hay "thuyết phục tôi" về một lựa chọn đã có (công cụ, thư viện, cơ chế), không phải nhờ review

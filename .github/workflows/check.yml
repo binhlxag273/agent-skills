@@ -1,8 +1,9 @@
 name: check
 
+# Repo công khai: kiểm bí mật phải chạy ở PR, trước khi lên master. Cả hai job chỉ vài giây.
 on:
   push:
-    branches: [main]
+    branches: [master]
   pull_request:
 
 permissions:
